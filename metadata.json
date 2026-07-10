@@ -1,0 +1,8 @@
+{
+  "name": "PERANGKAT PEMBELAJARAN  RA KBC",
+  "description": "Aplikasi penyusun Rencana Pelaksanaan Pembelajaran Harian (RPPH) untuk Raudhatul Athfal (RA) berlandaskan Kurikulum Berbasis Cinta (KBC).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
